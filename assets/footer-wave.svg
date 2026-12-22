@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 110" width="1200" height="110" role="img" aria-label="Building maintainable architectures, one component at a time.">
+  <defs>
+    <linearGradient id="footerBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B0D14" />
+      <stop offset="50%" stop-color="#0E121D" />
+      <stop offset="100%" stop-color="#0B0D14" />
+    </linearGradient>
+    <linearGradient id="waveTeal" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#4FD1C5" stop-opacity="0.06" />
+      <stop offset="50%" stop-color="#4FD1C5" stop-opacity="0.22" />
+      <stop offset="100%" stop-color="#FF8A7A" stop-opacity="0.08" />
+    </linearGradient>
+    <linearGradient id="waveCoral" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FF8A7A" stop-opacity="0.05" />
+      <stop offset="45%" stop-color="#4FD1C5" stop-opacity="0.16" />
+      <stop offset="100%" stop-color="#FF8A7A" stop-opacity="0.18" />
+    </linearGradient>
+    <linearGradient id="waveStroke" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#4FD1C5" stop-opacity="0" />
+      <stop offset="30%" stop-color="#4FD1C5" stop-opacity="0.55" />
+      <stop offset="70%" stop-color="#FF8A7A" stop-opacity="0.55" />
+      <stop offset="100%" stop-color="#FF8A7A" stop-opacity="0" />
+    </linearGradient>
+    <clipPath id="footerClip">
+      <rect x="0" y="0" width="1200" height="110" rx="18" />
+    </clipPath>
+    <style>
+      .caption {
+        font-family: 'Space Grotesk', 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, sans-serif;
+      }
+      .wave-drift {
+        animation: drift 10s ease-in-out infinite;
+      }
+      @keyframes drift {
+        0%, 100% { transform: translateY(0px); }
+        50% { transform: translateY(-4px); }
+      }
+    </style>
+  </defs>
+
+  <g clip-path="url(#footerClip)">
+    <rect width="1200" height="110" fill="url(#footerBg)" />
+
+    <path class="wave-drift" d="M0,74 C220,38 420,96 660,62 C880,32 1040,78 1200,52 L1200,110 L0,110 Z" fill="url(#waveTeal)" />
+    <path d="M0,84 C260,56 460,104 720,76 C940,52 1080,92 1200,68 L1200,110 L0,110 Z" fill="url(#waveCoral)" />
+    <path class="wave-drift" d="M0,74 C220,38 420,96 660,62 C880,32 1040,78 1200,52" fill="none" stroke="url(#waveStroke)" stroke-width="1.4" />
+
+    <text x="600" y="42" text-anchor="middle" class="caption" font-size="14" font-weight="500" letter-spacing="0.4" fill="#CBD5E1">
+      Building maintainable architectures, one component at a time.
+    </text>
+    <text x="600" y="64" text-anchor="middle" class="caption" font-size="11.5" font-weight="600" letter-spacing="1.4" fill="#4FD1C5">
+      JAVID SEYYEDI  •  FRONTEND DEVELOPER
+    </text>
+  </g>
+</svg>
